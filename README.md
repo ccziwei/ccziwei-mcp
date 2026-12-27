@@ -113,3 +113,5 @@ python -m unittest discover -s tests -v
 The suite uses synthetic inputs and the installed package. It checks all twelve clock transitions, calendrical boundaries, chart results, every six-line coin combination and both stdio entry points. No separate application or input files are required.
 
 Runtime dependencies are `lunar-python==1.4.8` (MIT) and `tzdata==2026.5` (Apache-2.0), installed separately. The MCP stdio implementation uses the Python standard library.
+
+<!-- mcp-name: io.github.ccziwei/ccziwei-mcp -->
