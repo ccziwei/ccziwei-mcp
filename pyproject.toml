@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccziwei-mcp"
+version = "0.1.0"
+description = "Deterministic Zi Wei Dou Shu, BaZi, Qimen, Liuyao and Meihua charts over MCP stdio"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["lunar-python==1.4.8", "tzdata==2026.5"]
+
+[project.urls]
+Homepage = "https://ccziwei.com"
+Repository = "https://github.com/ccziwei/ccziwei-mcp"
+
+[project.scripts]
+ccziwei-mcp = "ccziwei_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ccziwei_mcp"]
